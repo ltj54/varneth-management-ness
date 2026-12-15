@@ -84,8 +84,8 @@ export default function Home() {
 
       <section className="hero" id="top">
         <div className="atmosphere" aria-hidden="true"><i /><i /><i /></div>
-        <div className="hero-copy"><p className="eyebrow">{t.label}</p><h1>{t.title}<em>{t.italic}</em></h1><p className="intro">{t.intro}</p><p className="genre-line"><span>{t.genreLabel}</span>{t.genre}</p><div className="hero-actions"><a className="button" href="#musikk">{t.listen}<span aria-hidden="true">↘</span></a><a className="text-link" href="#kontakt">{t.contact} ↗</a></div></div>
-        <div className="emblem"><div className="halo" aria-hidden="true" /><Image src={`${basePath}/varneth-logo.jpg`} alt="Varneth Management — Music, People, Opportunities, Together. Building a Brighter Tomorrow." width={879} height={809} priority sizes="(max-width: 900px) 90vw, 48vw" /></div>
+        <div className="hero-copy"><p className="eyebrow">{t.label}</p><h1>{t.title}<em>{t.italic}</em></h1><p className="intro">{t.intro}</p><p className="genre-line"><span>{t.genreLabel}</span>{t.genre}</p><div className="hero-actions"><a className="button" href="#musikk">{t.listen}<span aria-hidden="true">↘</span></a><a className="text-link" href="#kontakt">{t.contact} ↗</a></div><a className="new-direction-link" href={`${basePath}/ny-retning/`}>{language === "nb" ? "Se forslag til ny side" : "Preview the new direction"} ↗</a></div>
+        <div className="emblem"><div className="halo" aria-hidden="true" /><Image src={`${basePath}/varneth-logo.jpg`} alt="Varneth Management — Music, People, Opportunities, Together. Building a Brighter Tomorrow." width={879} height={809} loading="eager" fetchPriority="high" sizes="(max-width: 900px) 90vw, 48vw" /></div>
         <div className="hero-bottom"><span>INDEPENDENT SOUND / NORWAY</span><a href="#musikk" aria-label={t.listen}>↓</a></div>
       </section>
 
@@ -116,7 +116,7 @@ export default function Home() {
         {selectedCover && <dialog ref={coverDialog} className="cover-modal" aria-labelledby="cover-modal-title" onCancel={() => setSelectedCover(null)} onClose={() => setSelectedCover(null)}>
           <div className="cover-modal-content">
             <button className="cover-close" type="button" onClick={() => setSelectedCover(null)} aria-label={language === "nb" ? "Lukk coverbildet" : "Close cover artwork"}>×</button>
-            <Image src={`${basePath}/covers/${selectedCover.file}.png`} alt={`${selectedCover.project} — ${selectedCover.title}`} width={selectedCover.size} height={selectedCover.size} priority sizes="(max-width: 900px) 92vw, 70vw" />
+            <Image src={`${basePath}/covers/${selectedCover.file}.png`} alt={`${selectedCover.project} — ${selectedCover.title}`} width={selectedCover.size} height={selectedCover.size} loading="eager" sizes="(max-width: 900px) 92vw, 70vw" />
             <div className="cover-modal-caption"><span>{selectedCover.project}</span><h3 id="cover-modal-title">{selectedCover.title}</h3><a className="text-link" href={selectedCover.socialUrl} target="_blank" rel="noreferrer">{t.projectLink} ↗</a></div>
           </div>
         </dialog>}

@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+.new-direction-link{display:inline-block;width:fit-content;margin-top:2rem;padding-bottom:.3rem;border-bottom:1px solid currentColor;color:var(--gold);font-size:.8rem}
+
 /* Music-led layout: compact project identities and prominent artwork. */
 .music .project { display:grid; grid-template-columns:6rem minmax(0,1fr); align-items:center; }
 .music .project-art.project-logo { height:6rem; aspect-ratio:1; padding:.5rem; }
