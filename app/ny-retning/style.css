@@ -40,8 +40,8 @@
 .nd-language button { padding: .3rem; border: 0; background: none; color: var(--nd-muted); font-size: .72rem; cursor: pointer; }
 .nd-language button[aria-pressed="true"] { color: var(--nd-accent); font-weight: 800; }
 
-.nd-hero { max-width: 820px; margin: auto; padding: 5rem 1.5rem 4.5rem; }
-.nd-hero-title { display: grid; grid-template-columns: minmax(0, 1fr) 11.5rem; gap: 1.5rem; align-items: center; }
+.nd-hero { max-width: 980px; margin: auto; padding: 5rem 1.5rem 4.5rem; }
+.nd-hero-title { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 1.5rem; align-items: center; }
 .nd-logo { width: 100%; }
 .nd-logo img { display: block; width: 100%; height: auto; }
 .nd-hero h1 { font-size: clamp(3rem, 6vw, 4.6rem); line-height: .97; letter-spacing: -.045em; }
@@ -66,6 +66,10 @@
 .nd-about-grid > p,
 .nd-section-head > p,
 .nd-contact-inner > p { color: var(--nd-muted); }
+.nd-service-facts { display: grid; margin: 2rem 0 0; border-top: 1px solid var(--nd-line); }
+.nd-service-facts > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; padding: .85rem 0; border-bottom: 1px solid var(--nd-line); }
+.nd-service-facts dt { color: var(--nd-muted); }
+.nd-service-facts dd { margin: 0; }
 .nd-pending { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--nd-line); }
 .nd-pending h3 { font-family: inherit; font-size: 1rem; font-weight: 700; }
 .nd-pending ul { display: grid; gap: .4rem; margin: 1rem 0 0; padding-left: 1.25rem; }
@@ -78,6 +82,9 @@
 .nd-booking-options { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0; padding: 0; list-style: none; }
 .nd-booking-options li { padding: .55rem .85rem; border: 1px solid var(--nd-line); color: var(--nd-ink); font-size: .85rem; }
 .nd-about-grid { max-width: 760px; margin: auto; }
+.nd-about-illustration { width: min(100%, 34rem); margin-top: 2rem !important; }
+.nd-about-illustration img { display: block; width: 100%; height: auto; }
+.nd-about-illustration figcaption { padding-top: .5rem; color: var(--nd-muted); font-size: .75rem; }
 .nd-background { background: var(--nd-paper); }
 .nd-section-head,
 .nd-course-list { max-width: 760px; margin-left: auto !important; margin-right: auto !important; }
@@ -92,6 +99,8 @@
 .nd-contact-inner > .nd-primary { margin-top: 1.7rem; }
 .nd-email { display: block; width: fit-content; margin-top: 1rem; color: var(--nd-accent); font-size: .9rem; }
 .nd-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.4rem max(1.5rem, calc((100vw - 760px) / 2)); background: var(--nd-paper); color: var(--nd-muted); font-size: .75rem; }
+.nd-varneth-logo { width: 13rem; aspect-ratio: 879 / 600; margin-bottom: .5rem !important; overflow: hidden; }
+.nd-varneth-logo img { display: block; width: 100%; height: auto; }
 .nd-footer a { color: var(--nd-accent); }
 
 .new-direction .contact-dialog { border-color: var(--nd-line); background: var(--nd-paper); color: var(--nd-ink); box-shadow: none; }
@@ -116,9 +125,6 @@
 @media (max-width: 900px) {
   .nd-header { flex-wrap: wrap; }
   .nd-header nav { order: 3; width: 100%; }
-}
-
-@media (max-width: 760px) {
   .nd-hero-title { grid-template-columns: 1fr; gap: 1.5rem; }
   .nd-logo { width: min(100%, 11.25rem); }
 }
@@ -128,6 +134,7 @@
   .nd-hero h1 { font-size: clamp(2.7rem, 11vw, 3.7rem); }
   .nd-portrait { height: 24rem; }
   .nd-section { padding-top: 3.4rem; padding-bottom: 3.4rem; }
+  .nd-service-facts > div { grid-template-columns: 1fr; gap: .1rem; }
   .nd-course-list li { display: block; }
   .nd-course-list a { display: inline-block; margin-top: .4rem; }
   .nd-footer { flex-direction: column; }

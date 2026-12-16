@@ -16,28 +16,35 @@ const certificates = [
 const copy = {
   nb: {
     skip: "Hopp til innhold",
-    draft: "Forslag til ny nettside · ikke publisert",
+    draft: "Forslag til ny forside",
     nav: ["Tilbud", "Timebestilling", "Om meg", "Kurs", "Kontakt"],
     firstName: "Henning",
     lastName: "Stockmann Ness",
     role: "Sosial terapeut",
     intro: "Jeg jobber mobilt som sosial terapeut og møter også kunder på nett via Teams.",
     contact: "Skriv til meg",
-    logo: "Lonewolf Nest",
+    logo: "Terapeut Ness – terapi og veiledning",
     portrait: "Portrett av Henning Stockmann Ness",
     serviceTitle: "Tilbudet",
-    serviceIntro: "Jeg jobber mobilt og møter kunder på nett via Teams. Ta kontakt hvis du vil vite mer eller avtale en time.",
+    serviceIntro: "Tilbudet er for deg som ønsker noen å snakke med eller trenger støtte i sosiale spørsmål. Jeg møter kunder mobilt eller på nett via Teams.",
+    serviceFacts: [
+      { label: "Område", value: "Møre og Romsdal og nordlige deler av Vestland" },
+      { label: "Varighet", value: "45 minutter" },
+      { label: "Pris", value: "500 kr per avtale" },
+    ],
     pendingTitle: "Må avklares før publisering",
-    pending: ["Hvem tilbudet passer for", "Hva en time innebærer og hvor lenge den varer", "Hvilke områder jeg reiser til", "Pris", "Løsning for timebestilling på nettsiden"],
+    pending: ["Hva som skjer i en time", "Hvilke steder i Vestland jeg reiser til", "Hvilke dager og tider som kan bestilles", "Oppsett av timebestilling på nettsiden"],
     bookingTitle: "Timebestilling",
-    bookingNote: "Eksempel på hvordan bestilling kan se ut. Varighet og tider er ikke fastsatt, og ingen time kan bestilles her ennå.",
-    bookingDuration: "Eksempel: 60 minutter",
+    bookingNote: "Tidslukene nedenfor er eksempler. Ingen time kan bestilles her ennå.",
+    bookingDuration: "45 minutter · 500 kr",
     bookingMethod: "Velg møteform",
     bookingMethods: ["Nettmøte via Teams", "Mobilt møte"],
     bookingTime: "Eksempler på ledige tider",
     bookingSlots: ["Mandag 10.00", "Onsdag 13.00", "Fredag 11.00"],
     aboutTitle: "Om meg",
-    aboutText: "Jeg heter Henning Stockmann Ness og arbeider som sosial terapeut. Jeg tilbyr møter både mobilt og på nett via Teams.",
+    aboutText: "Jeg heter Henning Stockmann Ness og arbeider som sosial terapeut. Jeg har 15 års erfaring med sosiale og atferdsmessige utfordringer. Jeg tar videreutdanning innen psykologi. Jeg tilbyr møter både mobilt og på nett via Teams.",
+    illustrationAlt: "KI-illustrasjon av Henning Stockmann Ness i et kontormiljø",
+    illustrationCaption: "KI-illustrasjon",
     coursesTitle: "Kurs",
     coursesIntro: "Jeg har gjennomført disse kursene ved The Priority Academy. CTAA-dokumentet viser et medlemskap for perioden 2025–2026.",
     open: "Se bevis",
@@ -48,28 +55,35 @@ const copy = {
   },
   en: {
     skip: "Skip to content",
-    draft: "Website proposal · not published",
+    draft: "Proposed new homepage",
     nav: ["Services", "Booking", "About me", "Courses", "Contact"],
     firstName: "Henning",
     lastName: "Stockmann Ness",
     role: "Social therapist",
     intro: "I work as a mobile social therapist and also meet clients online through Teams.",
     contact: "Write to me",
-    logo: "Lonewolf Nest",
+    logo: "Terapeut Ness – therapy and guidance",
     portrait: "Portrait of Henning Stockmann Ness",
     serviceTitle: "What I offer",
-    serviceIntro: "I work on a mobile basis and meet clients online through Teams. Get in touch to learn more or arrange a session.",
+    serviceIntro: "This service is for anyone who wants someone to talk to or support with social concerns. I meet clients in person on a mobile basis or online through Teams.",
+    serviceFacts: [
+      { label: "Area", value: "Møre og Romsdal and northern parts of Vestland" },
+      { label: "Duration", value: "45 minutes" },
+      { label: "Price", value: "NOK 500 per appointment" },
+    ],
     pendingTitle: "To confirm before publication",
-    pending: ["Who the service is for", "What happens in a session and how long it lasts", "Which areas I travel to", "Price", "A website booking solution"],
+    pending: ["What happens in a session", "Which places in Vestland I travel to", "Which days and times can be booked", "Setting up website booking"],
     bookingTitle: "Book a session",
-    bookingNote: "An example of how booking could work. Duration and times have not been confirmed, and no session can be booked here yet.",
-    bookingDuration: "Example: 60 minutes",
+    bookingNote: "The time slots below are examples. No session can be booked here yet.",
+    bookingDuration: "45 minutes · NOK 500",
     bookingMethod: "Choose how to meet",
     bookingMethods: ["Online via Teams", "Mobile meeting"],
     bookingTime: "Example available times",
     bookingSlots: ["Monday 10:00", "Wednesday 13:00", "Friday 11:00"],
     aboutTitle: "About me",
-    aboutText: "My name is Henning Stockmann Ness, and I work as a social therapist. I offer both mobile and online meetings through Teams.",
+    aboutText: "My name is Henning Stockmann Ness, and I work as a social therapist. I have 15 years of experience with social and behavioural challenges. I am undertaking further education in psychology. I offer both mobile and online meetings through Teams.",
+    illustrationAlt: "AI illustration of Henning Stockmann Ness in an office setting",
+    illustrationCaption: "AI illustration",
     coursesTitle: "Courses",
     coursesIntro: "I completed these courses with The Priority Academy. The CTAA document records membership for 2025–2026.",
     open: "View certificate",
@@ -111,7 +125,7 @@ export function NewDirection() {
           <div className="nd-hero-title">
             <h1>{t.firstName}<span>{t.lastName}</span></h1>
             <figure className="nd-logo">
-              <Image src={`${basePath}/lonewolf-nest-logo.png`} alt={t.logo} width={1536} height={1024} sizes="(max-width: 760px) 180px, 190px" />
+              <Image src={`${basePath}/terapeut-ness-logo.png`} alt={t.logo} width={1308} height={1202} sizes="(max-width: 900px) 180px, 240px" />
             </figure>
           </div>
           <p className="nd-role">{t.role}</p>
@@ -128,6 +142,9 @@ export function NewDirection() {
           <h2>{t.serviceTitle}</h2>
           <div>
             <p>{t.serviceIntro}</p>
+            <dl className="nd-service-facts">
+              {t.serviceFacts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
+            </dl>
             <div className="nd-pending">
               <h3>{t.pendingTitle}</h3>
               <ul>{t.pending.map((item) => <li key={item}>{item}</li>)}</ul>
@@ -155,7 +172,14 @@ export function NewDirection() {
       </section>
 
       <section className="nd-about nd-section" id="om">
-        <div className="nd-about-grid"><h2>{t.aboutTitle}</h2><p>{t.aboutText}</p></div>
+        <div className="nd-about-grid">
+          <h2>{t.aboutTitle}</h2>
+          <p>{t.aboutText}</p>
+          <figure className="nd-about-illustration">
+            <Image src={`${basePath}/henning-terapeut-illustrasjon.png`} alt={t.illustrationAlt} width={1202} height={1309} sizes="(max-width: 600px) 100vw, 540px" />
+            <figcaption>{t.illustrationCaption}</figcaption>
+          </figure>
+        </div>
       </section>
 
       <section className="nd-background nd-section" id="kurs">
@@ -178,7 +202,15 @@ export function NewDirection() {
           <a className="nd-email" href="mailto:bhstockmann@gmail.com">bhstockmann@gmail.com</a>
         </div>
       </section>
-      <footer className="nd-footer"><span>{t.footer}</span><a href={`${basePath}/`}>{t.old}</a></footer>
+      <footer className="nd-footer">
+        <div>
+          <figure className="nd-varneth-logo">
+            <Image src={`${basePath}/varneth-logo.jpg`} alt="Varneth Management" width={879} height={809} sizes="208px" />
+          </figure>
+          <span>{t.footer}</span>
+        </div>
+        <a href={`${basePath}/`}>{t.old}</a>
+      </footer>
     </main>
   );
 }
