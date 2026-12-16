@@ -70,17 +70,9 @@
 .nd-service-facts > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; padding: .85rem 0; border-bottom: 1px solid var(--nd-line); }
 .nd-service-facts dt { color: var(--nd-muted); }
 .nd-service-facts dd { margin: 0; }
-.nd-pending { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--nd-line); }
-.nd-pending h3 { font-family: inherit; font-size: 1rem; font-weight: 700; }
-.nd-pending ul { display: grid; gap: .4rem; margin: 1rem 0 0; padding-left: 1.25rem; }
 .nd-booking-inner { max-width: 760px; margin: auto; }
 .nd-booking-inner > p { color: var(--nd-muted); }
-.nd-booking-preview { margin-top: 2rem; padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid var(--nd-line); background: var(--nd-sand); }
-.nd-booking-duration { color: var(--nd-accent); font-size: .85rem; font-weight: 650; }
-.nd-booking-group { margin-top: 1.5rem; }
-.nd-booking-group h3 { margin: 0 0 .75rem; font: inherit; font-size: .9rem; font-weight: 650; }
-.nd-booking-options { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0; padding: 0; list-style: none; }
-.nd-booking-options li { padding: .55rem .85rem; border: 1px solid var(--nd-line); color: var(--nd-ink); font-size: .85rem; }
+.nd-booking-action { margin-top: 1.75rem; }
 .nd-about-grid { max-width: 760px; margin: auto; }
 .nd-about-illustration { width: min(100%, 34rem); margin-top: 2rem !important; }
 .nd-about-illustration img { display: block; width: 100%; height: auto; }
@@ -96,8 +88,7 @@
 .nd-course-list a { flex: 0 0 auto; color: var(--nd-accent); font-size: .8rem; font-weight: 650; }
 
 .nd-contact-inner { width: 100%; }
-.nd-contact-inner > .nd-primary { margin-top: 1.7rem; }
-.nd-email { display: block; width: fit-content; margin-top: 1rem; color: var(--nd-accent); font-size: .9rem; }
+.nd-email { display: block; width: fit-content; margin-top: 1.5rem; color: var(--nd-accent); font-size: .9rem; }
 .nd-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.4rem max(1.5rem, calc((100vw - 760px) / 2)); background: var(--nd-paper); color: var(--nd-muted); font-size: .75rem; }
 .nd-varneth-logo { width: 13rem; aspect-ratio: 879 / 600; margin-bottom: .5rem !important; overflow: hidden; }
 .nd-varneth-logo img { display: block; width: 100%; height: auto; }

@@ -17,30 +17,25 @@ const copy = {
   nb: {
     skip: "Hopp til innhold",
     draft: "Forslag til ny forside",
-    nav: ["Tilbud", "Timebestilling", "Om meg", "Kurs", "Kontakt"],
+    nav: ["Tilbud", "Avtal en samtale", "Om meg", "Kurs", "Kontakt"],
     firstName: "Henning",
     lastName: "Stockmann Ness",
     role: "Sosial terapeut",
-    intro: "Jeg jobber mobilt som sosial terapeut og møter også kunder på nett via Teams.",
-    contact: "Skriv til meg",
+    intro: "Jeg jobber mobilt som sosial terapeut og møter også klienter på nett via Teams.",
     logo: "Terapeut Ness – terapi og veiledning",
     portrait: "Portrett av Henning Stockmann Ness",
     serviceTitle: "Tilbudet",
-    serviceIntro: "Tilbudet er for deg som ønsker noen å snakke med eller trenger støtte i sosiale spørsmål. Jeg møter kunder mobilt eller på nett via Teams.",
+    serviceIntro: "Tilbudet er for deg som ønsker noen å snakke med eller trenger hjelp med sosiale utfordringer. Vi snakker om det du ønsker å ta opp, innenfor mine fagområder. Jeg møter klienter mobilt eller på nett via Teams.",
     serviceFacts: [
-      { label: "Område", value: "Møre og Romsdal og nordlige deler av Vestland" },
+      { label: "Område", value: "Fra Molde i nord til Førde i sør, og fra Måløy i vest til Sogndal i øst" },
+      { label: "Tid", value: "Mandag–fredag kl. 10–21" },
       { label: "Varighet", value: "45 minutter" },
       { label: "Pris", value: "500 kr per avtale" },
+      { label: "Ved besøk", value: "Reise og eventuelt opphold kommer i tillegg" },
     ],
-    pendingTitle: "Må avklares før publisering",
-    pending: ["Hva som skjer i en time", "Hvilke steder i Vestland jeg reiser til", "Hvilke dager og tider som kan bestilles", "Oppsett av timebestilling på nettsiden"],
-    bookingTitle: "Timebestilling",
-    bookingNote: "Tidslukene nedenfor er eksempler. Ingen time kan bestilles her ennå.",
-    bookingDuration: "45 minutter · 500 kr",
-    bookingMethod: "Velg møteform",
-    bookingMethods: ["Nettmøte via Teams", "Mobilt møte"],
-    bookingTime: "Eksempler på ledige tider",
-    bookingSlots: ["Mandag 10.00", "Onsdag 13.00", "Fredag 11.00"],
+    bookingTitle: "Avtal en samtale",
+    bookingNote: "Send meg en melding hvis du ønsker et nettmøte via Teams eller at jeg kommer til deg. Skriv gjerne hvilke dager og tider som passer. Så avtaler vi tidspunkt og praktiske detaljer direkte.",
+    bookingAction: "Ta kontakt om en samtale",
     aboutTitle: "Om meg",
     aboutText: "Jeg heter Henning Stockmann Ness og arbeider som sosial terapeut. Jeg har 15 års erfaring med sosiale og atferdsmessige utfordringer. Jeg tar videreutdanning innen psykologi. Jeg tilbyr møter både mobilt og på nett via Teams.",
     illustrationAlt: "KI-illustrasjon av Henning Stockmann Ness i et kontormiljø",
@@ -49,37 +44,32 @@ const copy = {
     coursesIntro: "Jeg har gjennomført disse kursene ved The Priority Academy. CTAA-dokumentet viser et medlemskap for perioden 2025–2026.",
     open: "Se bevis",
     contactTitle: "Kontakt",
-    contactText: "Ta kontakt hvis du vil spørre om tilbudet eller avtale en time. Timebestilling på nettsiden er ikke klar ennå.",
+    contactText: "Har du spørsmål om tilbudet? Du kan skrive til meg på e-post.",
     footer: "Utkast for Varneth Management Ness",
     old: "Tilbake til dagens side",
   },
   en: {
     skip: "Skip to content",
     draft: "Proposed new homepage",
-    nav: ["Services", "Booking", "About me", "Courses", "Contact"],
+    nav: ["Services", "Arrange a session", "About me", "Courses", "Contact"],
     firstName: "Henning",
     lastName: "Stockmann Ness",
     role: "Social therapist",
     intro: "I work as a mobile social therapist and also meet clients online through Teams.",
-    contact: "Write to me",
     logo: "Terapeut Ness – therapy and guidance",
     portrait: "Portrait of Henning Stockmann Ness",
     serviceTitle: "What I offer",
-    serviceIntro: "This service is for anyone who wants someone to talk to or support with social concerns. I meet clients in person on a mobile basis or online through Teams.",
+    serviceIntro: "This service is for anyone who wants someone to talk to or help with social challenges. We talk about what you want to discuss, within my areas of practice. I meet clients in person on a mobile basis or online through Teams.",
     serviceFacts: [
-      { label: "Area", value: "Møre og Romsdal and northern parts of Vestland" },
+      { label: "Area", value: "From Molde in the north to Førde in the south, and from Måløy in the west to Sogndal in the east" },
+      { label: "Hours", value: "Monday–Friday, 10:00–21:00" },
       { label: "Duration", value: "45 minutes" },
       { label: "Price", value: "NOK 500 per appointment" },
+      { label: "In-person visits", value: "Travel and any accommodation are charged separately" },
     ],
-    pendingTitle: "To confirm before publication",
-    pending: ["What happens in a session", "Which places in Vestland I travel to", "Which days and times can be booked", "Setting up website booking"],
-    bookingTitle: "Book a session",
-    bookingNote: "The time slots below are examples. No session can be booked here yet.",
-    bookingDuration: "45 minutes · NOK 500",
-    bookingMethod: "Choose how to meet",
-    bookingMethods: ["Online via Teams", "Mobile meeting"],
-    bookingTime: "Example available times",
-    bookingSlots: ["Monday 10:00", "Wednesday 13:00", "Friday 11:00"],
+    bookingTitle: "Arrange a session",
+    bookingNote: "Send me a message if you would like to meet online through Teams or have me come to you. You can suggest days and times that suit you. We will agree on a time and the practical details directly.",
+    bookingAction: "Ask about a session",
     aboutTitle: "About me",
     aboutText: "My name is Henning Stockmann Ness, and I work as a social therapist. I have 15 years of experience with social and behavioural challenges. I am undertaking further education in psychology. I offer both mobile and online meetings through Teams.",
     illustrationAlt: "AI illustration of Henning Stockmann Ness in an office setting",
@@ -88,7 +78,7 @@ const copy = {
     coursesIntro: "I completed these courses with The Priority Academy. The CTAA document records membership for 2025–2026.",
     open: "View certificate",
     contactTitle: "Contact",
-    contactText: "Get in touch to ask about the service or arrange a session. Online booking is not available yet.",
+    contactText: "Have a question about the service? You can email me.",
     footer: "Draft for Varneth Management Ness",
     old: "Back to the current website",
   },
@@ -130,7 +120,7 @@ export function NewDirection() {
           </div>
           <p className="nd-role">{t.role}</p>
           <p className="nd-lead">{t.intro}</p>
-          <a className="nd-primary nd-hero-action" href="#kontakt">{t.contact}</a>
+          <a className="nd-primary nd-hero-action" href="#bestilling">{t.bookingTitle}</a>
         </div>
         <figure className="nd-portrait">
           <Image src={`${basePath}/henning-stockmann-ness-portrait.png`} alt={t.portrait} width={1086} height={1448} loading="eager" fetchPriority="high" sizes="(max-width: 800px) 100vw, 42vw" />
@@ -145,10 +135,6 @@ export function NewDirection() {
             <dl className="nd-service-facts">
               {t.serviceFacts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
             </dl>
-            <div className="nd-pending">
-              <h3>{t.pendingTitle}</h3>
-              <ul>{t.pending.map((item) => <li key={item}>{item}</li>)}</ul>
-            </div>
           </div>
         </div>
       </section>
@@ -157,17 +143,7 @@ export function NewDirection() {
         <div className="nd-booking-inner">
           <h2>{t.bookingTitle}</h2>
           <p>{t.bookingNote}</p>
-          <div className="nd-booking-preview">
-            <p className="nd-booking-duration">{t.bookingDuration}</p>
-            <div className="nd-booking-group">
-              <h3>{t.bookingMethod}</h3>
-              <ul className="nd-booking-options">{t.bookingMethods.map((method) => <li key={method}>{method}</li>)}</ul>
-            </div>
-            <div className="nd-booking-group">
-              <h3>{t.bookingTime}</h3>
-              <ul className="nd-booking-options">{t.bookingSlots.map((slot) => <li key={slot}>{slot}</li>)}</ul>
-            </div>
-          </div>
+          <ContactForm className="nd-primary nd-booking-action" label={t.bookingAction} language={language} />
         </div>
       </section>
 
@@ -198,7 +174,6 @@ export function NewDirection() {
         <div className="nd-contact-inner">
           <h2>{t.contactTitle}</h2>
           <p>{t.contactText}</p>
-          <ContactForm className="nd-primary" label={t.contact} language={language} />
           <a className="nd-email" href="mailto:bhstockmann@gmail.com">bhstockmann@gmail.com</a>
         </div>
       </section>
