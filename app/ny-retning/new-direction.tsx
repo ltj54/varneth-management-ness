@@ -38,6 +38,7 @@ const copy = {
     ],
     dogTitle: "Hundetrening",
     dogText: "Jeg er også hundeinstruktør og tilbyr trening av hunder som skal fungere som emosjonell støtte (ESA). Ta kontakt hvis du vil vite mer om dette tilbudet.",
+    dogPhoto: "Henning sammen med hunden sin",
     musicTitle: "LIFT UP",
     musicText: "Klienter kan lytte til LIFT UP-musikken gratis på Spotify.",
     musicLink: "Hør musikken på Spotify",
@@ -75,6 +76,7 @@ const copy = {
     ],
     dogTitle: "Dog training",
     dogText: "I am also a dog trainer and offer training for dogs intended to provide emotional support (ESA). Contact me if you would like to know more about this service.",
+    dogPhoto: "Henning with his dog",
     musicTitle: "LIFT UP",
     musicText: "Clients can listen to LIFT UP music for free on Spotify.",
     musicLink: "Listen on Spotify",
@@ -147,6 +149,7 @@ export function NewDirection() {
             <div className="nd-dog-service">
               <h3>{t.dogTitle}</h3>
               <p>{t.dogText}</p>
+              <Image className="nd-dog-photo" src={`${basePath}/henning-med-hund.jpg`} alt={t.dogPhoto} width={1152} height={1152} sizes="(max-width: 800px) 100vw, 400px" />
             </div>
             <div className="nd-music-service">
               <h3>{t.musicTitle}</h3>
