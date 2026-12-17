@@ -26,7 +26,6 @@
 
 .nd-skip { position: absolute; top: -5rem; left: 1rem; z-index: 20; padding: .6rem 1rem; background: var(--nd-accent); color: var(--nd-paper); }
 .nd-skip:focus { top: 1rem; }
-.nd-draft { padding: .45rem 1rem; background: var(--nd-sand); text-align: center; font-size: .72rem; font-weight: 600; }
 
 .nd-header { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; max-width: 1100px; margin: auto; padding: 1.3rem 1.5rem; border-bottom: 1px solid var(--nd-line); }
 .nd-brand { color: var(--nd-ink); font-family: var(--serif); font-size: 1.35rem; white-space: nowrap; }
@@ -34,8 +33,8 @@
 .nd-header nav a { color: var(--nd-accent); font-size: .8rem; font-weight: 600; }
 .nd-header nav a:hover,
 .nd-course-list a:hover,
-.nd-email:hover,
-.nd-footer a:hover { text-decoration: underline; text-underline-offset: .25rem; }
+.nd-music-service a:hover,
+.nd-email:hover { text-decoration: underline; text-underline-offset: .25rem; }
 .nd-language { display: flex; gap: .3rem; align-items: center; }
 .nd-language button { padding: .3rem; border: 0; background: none; color: var(--nd-muted); font-size: .72rem; cursor: pointer; }
 .nd-language button[aria-pressed="true"] { color: var(--nd-accent); font-weight: 800; }
@@ -70,6 +69,13 @@
 .nd-service-facts > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; padding: .85rem 0; border-bottom: 1px solid var(--nd-line); }
 .nd-service-facts dt { color: var(--nd-muted); }
 .nd-service-facts dd { margin: 0; }
+.nd-dog-service { margin-top: 2.5rem; }
+.nd-dog-service h3 { margin-bottom: .5rem; font-size: 1.25rem; font-weight: 600; }
+.nd-dog-service p { color: var(--nd-muted); }
+.nd-music-service { margin-top: 2rem; }
+.nd-music-service h3 { margin-bottom: .5rem; font-size: 1.25rem; font-weight: 600; }
+.nd-music-service p { color: var(--nd-muted); }
+.nd-music-service a { display: inline-block; margin-top: .6rem; color: var(--nd-accent); font-size: .9rem; font-weight: 600; }
 .nd-booking-inner { max-width: 760px; margin: auto; }
 .nd-booking-inner > p { color: var(--nd-muted); }
 .nd-booking-action { margin-top: 1.75rem; }
@@ -89,10 +95,9 @@
 
 .nd-contact-inner { width: 100%; }
 .nd-email { display: block; width: fit-content; margin-top: 1.5rem; color: var(--nd-accent); font-size: .9rem; }
-.nd-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.4rem max(1.5rem, calc((100vw - 760px) / 2)); background: var(--nd-paper); color: var(--nd-muted); font-size: .75rem; }
+.nd-footer { padding: 1.4rem max(1.5rem, calc((100vw - 760px) / 2)); background: var(--nd-paper); color: var(--nd-muted); font-size: .75rem; }
 .nd-varneth-logo { width: 13rem; aspect-ratio: 879 / 600; margin-bottom: .5rem !important; overflow: hidden; }
 .nd-varneth-logo img { display: block; width: 100%; height: auto; }
-.nd-footer a { color: var(--nd-accent); }
 
 .new-direction .contact-dialog { border-color: var(--nd-line); background: var(--nd-paper); color: var(--nd-ink); box-shadow: none; }
 .new-direction .contact-dialog::backdrop { background: #000b; backdrop-filter: none; }
@@ -128,5 +133,4 @@
   .nd-service-facts > div { grid-template-columns: 1fr; gap: .1rem; }
   .nd-course-list li { display: block; }
   .nd-course-list a { display: inline-block; margin-top: .4rem; }
-  .nd-footer { flex-direction: column; }
 }

@@ -4,9 +4,9 @@ import "@fontsource-variable/work-sans/wght.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ltj54.github.io/varneth-management-ness"),
-  title: "Varneth Management Ness | Music, People, Opportunities",
-  description: "Varneth Management Ness — KI-musikkproduksjon, egne utgivelser, noveller basert på sangtekster og erfaringsbasert bruk av musikk.",
+  metadataBase: new URL("https://varneth.eu"),
+  title: "Henning Stockmann Ness | Sosial terapeut",
+  description: "Samtaler med Henning Stockmann Ness, mobilt eller på nett via Teams.",
   icons: { icon: `${process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? ""}/favicon.svg` },
 };
 

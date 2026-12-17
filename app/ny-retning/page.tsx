@@ -3,8 +3,9 @@ import { NewDirection } from "./new-direction";
 import "./style.css";
 
 export const metadata: Metadata = {
-  title: "Ny retning – forslag til Varneth Management Ness",
-  description: "Et lokalt utkast til en ny presentasjon av Henning Stockmann Ness.",
+  title: "Henning Stockmann Ness | Sosial terapeut",
+  description: "Samtaler med Henning Stockmann Ness, mobilt eller på nett via Teams.",
+  alternates: { canonical: "/" },
   robots: { index: false, follow: false },
 };
 

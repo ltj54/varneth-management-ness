@@ -5,18 +5,21 @@ import { useEffect, useState } from "react";
 import { ContactForm } from "../contact-form";
 
 const basePath = process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? "";
+const liftUpUrl = "https://open.spotify.com/playlist/4oVSFjTjRKEowuHdfMS1R3";
 
 const certificates = [
-  { file: "eft-tft", nb: "EFT/TFT", en: "EFT/TFT", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
-  { file: "emotional-intelligence", nb: "Emosjonell intelligens", en: "Emotional intelligence", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
-  { file: "cbt-coach", nb: "CBT coaching", en: "CBT coaching", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
-  { file: "membership", nb: "CTAA-medlemsbevis", en: "CTAA membership certificate", detailNb: "Medlemsperiode 2025–2026", detailEn: "Membership period 2025–2026" },
+  { file: "eft-tft-clean.webp", nb: "EFT/TFT", en: "EFT/TFT", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
+  { file: "emotional-intelligence-clean.webp", nb: "Emosjonell intelligens", en: "Emotional intelligence", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
+  { file: "cbt-coach-clean.webp", nb: "CBT coaching", en: "CBT coaching", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
+  { file: "membership-clean.webp", nb: "CTAA-medlemsbevis", en: "CTAA membership certificate", detailNb: "Medlemsperiode 2025–2026", detailEn: "Membership period 2025–2026" },
+  { file: "dog-training-original.jpg", nb: "Innføring i hundens språk og atferd", en: "Introduction to canine language and behaviour", detailNb: "Nordisk Utdanningssenter for Hundetrenere · trinn 1 · 2021", detailEn: "Nordic Centre for Dog Training · level 1 · 2021" },
+  { file: "advanced-canine-original.jpg", nb: "Advanced Canine Training & Behaviour", en: "Advanced Canine Training & Behaviour", detailNb: "Will Atherton Academy", detailEn: "Will Atherton Academy" },
+  { file: "esa-registration-original.jpg", nb: "ESA-registrering for Aikiro", en: "ESA registration for Aikiro", detailNb: "Registreringsdokument for hunden", detailEn: "Registration document for the dog" },
 ];
 
 const copy = {
   nb: {
     skip: "Hopp til innhold",
-    draft: "Forslag til ny forside",
     nav: ["Tilbud", "Avtal en samtale", "Om meg", "Kurs", "Kontakt"],
     firstName: "Henning",
     lastName: "Stockmann Ness",
@@ -33,6 +36,11 @@ const copy = {
       { label: "Pris", value: "500 kr per avtale" },
       { label: "Ved besøk", value: "Reise og eventuelt opphold kommer i tillegg" },
     ],
+    dogTitle: "Hundetrening",
+    dogText: "Jeg er også hundeinstruktør og tilbyr trening av hunder som skal fungere som emosjonell støtte (ESA). Ta kontakt hvis du vil vite mer om dette tilbudet.",
+    musicTitle: "LIFT UP",
+    musicText: "Klienter kan lytte til LIFT UP-musikken gratis på Spotify.",
+    musicLink: "Hør musikken på Spotify",
     bookingTitle: "Avtal en samtale",
     bookingNote: "Send meg en melding hvis du ønsker et nettmøte via Teams eller at jeg kommer til deg. Skriv gjerne hvilke dager og tider som passer. Så avtaler vi tidspunkt og praktiske detaljer direkte.",
     bookingAction: "Ta kontakt om en samtale",
@@ -40,17 +48,15 @@ const copy = {
     aboutText: "Jeg heter Henning Stockmann Ness og arbeider som sosial terapeut. Jeg har 15 års erfaring med sosiale og atferdsmessige utfordringer. Jeg tar videreutdanning innen psykologi. Jeg tilbyr møter både mobilt og på nett via Teams.",
     illustrationAlt: "KI-illustrasjon av Henning Stockmann Ness i et kontormiljø",
     illustrationCaption: "KI-illustrasjon",
-    coursesTitle: "Kurs",
-    coursesIntro: "Jeg har gjennomført disse kursene ved The Priority Academy. CTAA-dokumentet viser et medlemskap for perioden 2025–2026.",
-    open: "Se bevis",
+    coursesTitle: "Kurs og dokumenter",
+    coursesIntro: "Her finner du kursbevisene mine, medlemsbeviset fra CTAA og registreringsdokumentet for Aikiro.",
+    open: "Se dokument",
     contactTitle: "Kontakt",
     contactText: "Har du spørsmål om tilbudet? Du kan skrive til meg på e-post.",
-    footer: "Utkast for Varneth Management Ness",
-    old: "Tilbake til dagens side",
+    footer: "Henning Stockmann Ness · Sosial terapeut",
   },
   en: {
     skip: "Skip to content",
-    draft: "Proposed new homepage",
     nav: ["Services", "Arrange a session", "About me", "Courses", "Contact"],
     firstName: "Henning",
     lastName: "Stockmann Ness",
@@ -67,6 +73,11 @@ const copy = {
       { label: "Price", value: "NOK 500 per appointment" },
       { label: "In-person visits", value: "Travel and any accommodation are charged separately" },
     ],
+    dogTitle: "Dog training",
+    dogText: "I am also a dog trainer and offer training for dogs intended to provide emotional support (ESA). Contact me if you would like to know more about this service.",
+    musicTitle: "LIFT UP",
+    musicText: "Clients can listen to LIFT UP music for free on Spotify.",
+    musicLink: "Listen on Spotify",
     bookingTitle: "Arrange a session",
     bookingNote: "Send me a message if you would like to meet online through Teams or have me come to you. You can suggest days and times that suit you. We will agree on a time and the practical details directly.",
     bookingAction: "Ask about a session",
@@ -74,13 +85,12 @@ const copy = {
     aboutText: "My name is Henning Stockmann Ness, and I work as a social therapist. I have 15 years of experience with social and behavioural challenges. I am undertaking further education in psychology. I offer both mobile and online meetings through Teams.",
     illustrationAlt: "AI illustration of Henning Stockmann Ness in an office setting",
     illustrationCaption: "AI illustration",
-    coursesTitle: "Courses",
-    coursesIntro: "I completed these courses with The Priority Academy. The CTAA document records membership for 2025–2026.",
-    open: "View certificate",
+    coursesTitle: "Courses and documents",
+    coursesIntro: "Here you can view my course certificates, CTAA membership certificate and the registration document for Aikiro.",
+    open: "View document",
     contactTitle: "Contact",
     contactText: "Have a question about the service? You can email me.",
-    footer: "Draft for Varneth Management Ness",
-    old: "Back to the current website",
+    footer: "Henning Stockmann Ness · Social therapist",
   },
 };
 
@@ -93,7 +103,6 @@ export function NewDirection() {
   return (
     <main className="new-direction" id="top">
       <a className="nd-skip" href="#content">{t.skip}</a>
-      <div className="nd-draft">{t.draft}</div>
       <header className="nd-header">
         <a className="nd-brand" href="#top">Henning Stockmann Ness</a>
         <nav aria-label={language === "nb" ? "Hovedmeny" : "Main menu"}>
@@ -135,6 +144,15 @@ export function NewDirection() {
             <dl className="nd-service-facts">
               {t.serviceFacts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
             </dl>
+            <div className="nd-dog-service">
+              <h3>{t.dogTitle}</h3>
+              <p>{t.dogText}</p>
+            </div>
+            <div className="nd-music-service">
+              <h3>{t.musicTitle}</h3>
+              <p>{t.musicText}</p>
+              <a href={liftUpUrl} target="_blank" rel="noreferrer">{t.musicLink} ↗</a>
+            </div>
           </div>
         </div>
       </section>
@@ -164,7 +182,7 @@ export function NewDirection() {
           {certificates.map((certificate) => (
             <li key={certificate.file}>
               <span><strong>{language === "nb" ? certificate.nb : certificate.en}</strong><small>{language === "nb" ? certificate.detailNb : certificate.detailEn}</small></span>
-              <a href={`${basePath}/ny-side/${certificate.file}-clean.webp`} target="_blank" rel="noreferrer">{t.open}</a>
+              <a href={`${basePath}/ny-side/${certificate.file}`} target="_blank" rel="noreferrer">{t.open}</a>
             </li>
           ))}
         </ul>
@@ -184,7 +202,6 @@ export function NewDirection() {
           </figure>
           <span>{t.footer}</span>
         </div>
-        <a href={`${basePath}/`}>{t.old}</a>
       </footer>
     </main>
   );
