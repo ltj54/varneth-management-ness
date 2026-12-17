@@ -52,6 +52,7 @@ const copy = {
     open: "Se dokument",
     contactTitle: "Kontakt",
     contactText: "Har du spørsmål om tilbudet? Du kan skrive til meg på e-post.",
+    discordText: "Du kan også snakke med meg på Discord.",
     footer: "Henning Stockmann Ness · Sosial terapeut",
   },
   en: {
@@ -88,6 +89,7 @@ const copy = {
     open: "View document",
     contactTitle: "Contact",
     contactText: "Have a question about the service? You can email me.",
+    discordText: "You can also talk with me on Discord.",
     footer: "Henning Stockmann Ness · Social therapist",
   },
 };
@@ -190,6 +192,7 @@ export function NewDirection() {
           <h2>{t.contactTitle}</h2>
           <p>{t.contactText}</p>
           <a className="nd-email" href="mailto:bhstockmann@gmail.com">bhstockmann@gmail.com</a>
+          <p>{t.discordText} <a href="https://discord.gg/Br6gMfUx" target="_blank" rel="noopener noreferrer">Discord ↗</a></p>
         </div>
       </section>
       <footer className="nd-footer">
