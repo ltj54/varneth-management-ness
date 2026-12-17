@@ -46,8 +46,7 @@ const copy = {
     bookingAction: "Ta kontakt om en samtale",
     aboutTitle: "Om meg",
     aboutText: "Jeg heter Henning Stockmann Ness og arbeider som sosial terapeut. Jeg har 15 års erfaring med sosiale og atferdsmessige utfordringer. Jeg tar videreutdanning innen psykologi. Jeg tilbyr møter både mobilt og på nett via Teams.",
-    illustrationAlt: "KI-illustrasjon av Henning Stockmann Ness i et kontormiljø",
-    illustrationCaption: "KI-illustrasjon",
+    illustrationAlt: "Illustrert portrett av Henning Stockmann Ness i et kontormiljø",
     coursesTitle: "Kurs og dokumenter",
     coursesIntro: "Her finner du kursbevisene mine, medlemsbeviset fra CTAA og registreringsdokumentet for Aikiro.",
     open: "Se dokument",
@@ -83,8 +82,7 @@ const copy = {
     bookingAction: "Ask about a session",
     aboutTitle: "About me",
     aboutText: "My name is Henning Stockmann Ness, and I work as a social therapist. I have 15 years of experience with social and behavioural challenges. I am undertaking further education in psychology. I offer both mobile and online meetings through Teams.",
-    illustrationAlt: "AI illustration of Henning Stockmann Ness in an office setting",
-    illustrationCaption: "AI illustration",
+    illustrationAlt: "Illustrated portrait of Henning Stockmann Ness in an office setting",
     coursesTitle: "Courses and documents",
     coursesIntro: "Here you can view my course certificates, CTAA membership certificate and the registration document for Aikiro.",
     open: "View document",
@@ -171,7 +169,6 @@ export function NewDirection() {
           <p>{t.aboutText}</p>
           <figure className="nd-about-illustration">
             <Image src={`${basePath}/henning-terapeut-illustrasjon.png`} alt={t.illustrationAlt} width={1202} height={1309} sizes="(max-width: 600px) 100vw, 540px" />
-            <figcaption>{t.illustrationCaption}</figcaption>
           </figure>
         </div>
       </section>

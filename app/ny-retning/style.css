@@ -82,7 +82,6 @@
 .nd-about-grid { max-width: 760px; margin: auto; }
 .nd-about-illustration { width: min(100%, 34rem); margin-top: 2rem !important; }
 .nd-about-illustration img { display: block; width: 100%; height: auto; }
-.nd-about-illustration figcaption { padding-top: .5rem; color: var(--nd-muted); font-size: .75rem; }
 .nd-background { background: var(--nd-paper); }
 .nd-section-head,
 .nd-course-list { max-width: 760px; margin-left: auto !important; margin-right: auto !important; }
