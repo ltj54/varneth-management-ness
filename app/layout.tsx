@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://varneth.eu"),
   title: "Henning Stockmann Ness | Sosial terapeut",
-  description: "Samtaler med Henning Stockmann Ness, mobilt eller på nett via Teams.",
+  description: "Samtaler med Henning Stockmann Ness, mobilt eller på nett via Zoom.",
   icons: { icon: `${process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? ""}/favicon.svg` },
 };
 

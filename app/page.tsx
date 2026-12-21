@@ -4,7 +4,7 @@ import "./ny-retning/style.css";
 
 export const metadata: Metadata = {
   title: "Henning Stockmann Ness | Sosial terapeut",
-  description: "Samtaler med Henning Stockmann Ness, mobilt eller på nett via Teams. Se tilbud, pris, område og kontaktinformasjon.",
+  description: "Samtaler med Henning Stockmann Ness, mobilt eller på nett via Zoom. Se tilbud, pris, område og kontaktinformasjon.",
   alternates: { canonical: "/" },
 };
 
