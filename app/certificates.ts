@@ -1,0 +1,9 @@
+export const certificates = [
+  { slug: "eft-tft", file: "eft-tft-clean.webp", nb: "EFT/TFT", en: "EFT/TFT", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025", width: 3656, height: 2720 },
+  { slug: "emosjonell-intelligens", file: "emotional-intelligence-clean.webp", nb: "Emosjonell intelligens", en: "Emotional intelligence", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025", width: 3656, height: 2805 },
+  { slug: "cbt-coaching", file: "cbt-coach-clean.webp", nb: "CBT coaching", en: "CBT coaching", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025", width: 3656, height: 2762 },
+  { slug: "ctaa-medlemsbevis", file: "ctaa-membership-2026.jpg", nb: "CTAA-medlemsbevis", en: "CTAA membership certificate", detailNb: "Medlemsperiode 2026–2027", detailEn: "Membership period 2026–2027", width: 1072, height: 760 },
+  { slug: "hundens-sprak-og-atferd", file: "dog-training-original.jpg", nb: "Innføring i hundens språk og atferd", en: "Introduction to canine language and behaviour", detailNb: "Nordisk Utdanningssenter for Hundetrenere · trinn 1 · 2021", detailEn: "Nordic Centre for Dog Training · level 1 · 2021", width: 4080, height: 3060 },
+  { slug: "advanced-canine-training", file: "advanced-canine-original.jpg", nb: "Advanced Canine Training & Behaviour", en: "Advanced Canine Training & Behaviour", detailNb: "Will Atherton Academy", detailEn: "Will Atherton Academy", width: 4080, height: 3060 },
+  { slug: "esa-aikiro", file: "esa-registration-original.jpg", nb: "ESA-registrering for Aikiro", en: "ESA registration for Aikiro", detailNb: "Registreringsdokument for hunden", detailEn: "Registration document for the dog", width: 4080, height: 3060 },
+] as const;

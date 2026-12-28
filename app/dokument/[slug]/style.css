@@ -1,0 +1,7 @@
+.document-page { min-height: 100vh; padding: clamp(1rem, 4vw, 3rem); background: #080909; color: #eee7dc; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.document-page-header { max-width: 76rem; margin: 0 auto 1.5rem; }
+.document-page-header a { color: #c7a370; text-decoration: none; }
+.document-page-header a:hover { text-decoration: underline; }
+.document-page-header h1 { margin: 1.5rem 0 .25rem; font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 400; }
+.document-page-header p { margin: 0; color: #c1b9ac; }
+.document-page > img { display: block; width: auto; max-width: 100%; height: auto; max-height: 80vh; margin: 0 auto; }

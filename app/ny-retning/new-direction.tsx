@@ -3,19 +3,10 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ContactForm } from "../contact-form";
+import { certificates } from "../certificates";
 
 const basePath = process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? "";
 const liftUpUrl = "https://open.spotify.com/playlist/4oVSFjTjRKEowuHdfMS1R3";
-
-const certificates = [
-  { file: "eft-tft-clean.webp", nb: "EFT/TFT", en: "EFT/TFT", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
-  { file: "emotional-intelligence-clean.webp", nb: "Emosjonell intelligens", en: "Emotional intelligence", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
-  { file: "cbt-coach-clean.webp", nb: "CBT coaching", en: "CBT coaching", detailNb: "The Priority Academy · september 2025", detailEn: "The Priority Academy · September 2025" },
-  { file: "ctaa-membership-2026.jpg", nb: "CTAA-medlemsbevis", en: "CTAA membership certificate", detailNb: "Medlemsperiode 2026–2027", detailEn: "Membership period 2026–2027" },
-  { file: "dog-training-original.jpg", nb: "Innføring i hundens språk og atferd", en: "Introduction to canine language and behaviour", detailNb: "Nordisk Utdanningssenter for Hundetrenere · trinn 1 · 2021", detailEn: "Nordic Centre for Dog Training · level 1 · 2021" },
-  { file: "advanced-canine-original.jpg", nb: "Advanced Canine Training & Behaviour", en: "Advanced Canine Training & Behaviour", detailNb: "Will Atherton Academy", detailEn: "Will Atherton Academy" },
-  { file: "esa-registration-original.jpg", nb: "ESA-registrering for Aikiro", en: "ESA registration for Aikiro", detailNb: "Registreringsdokument for hunden", detailEn: "Registration document for the dog" },
-];
 
 const copy = {
   nb: {
@@ -189,7 +180,7 @@ export function NewDirection() {
           {certificates.map((certificate) => (
             <li key={certificate.file}>
               <span><strong>{language === "nb" ? certificate.nb : certificate.en}</strong><small>{language === "nb" ? certificate.detailNb : certificate.detailEn}</small></span>
-              <a href={`${basePath}/ny-side/${certificate.file}`} target="_blank" rel="noreferrer">{t.open}</a>
+              <a href={`${basePath}/dokument/${certificate.slug}/`} target="_blank" rel="noopener noreferrer">{t.open}</a>
             </li>
           ))}
         </ul>
