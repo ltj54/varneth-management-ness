@@ -35,7 +35,7 @@ export default async function DocumentPage({ params }: Props) {
         <h1>{certificate.nb}</h1>
         <p>{certificate.detailNb}</p>
       </div>
-      <Image src={`${basePath}/ny-side/${certificate.file}`} alt={certificate.nb} width={certificate.width} height={certificate.height} sizes="100vw" />
+      <Image src={`${basePath}/ny-side/${certificate.file}`} alt={certificate.nb} width={certificate.width} height={certificate.height} loading="eager" sizes="100vw" />
     </main>
   );
 }
