@@ -42,8 +42,10 @@ const copy = {
     illustrationAlt: "Illustrert portrett av Henning Stockmann Ness i et kontormiljø",
     coursesTitle: "Kurs og dokumenter",
     coursesIntro: "Her finner du kursbevisene mine, medlemsbeviset fra CTAA og registreringsdokumentet for Aikiro.",
-    ctaaExplanation: "CTAA står for Complementary Therapists Accredited Association. Det er en britisk bransjeorganisasjon for utøvere innen komplementær behandling, coaching og velvære. CTAA tilbyr medlemskap for utøvere og akkreditering av kursleverandører. Beviset nedenfor viser mitt medlemskap for 2026–2027.",
+    ctaaExplanation: "CTAA står for Complementary Therapists Accredited Association. Den britiske bransjeorganisasjonen tilbyr medlemskap og vurdering av utøvere innen alternativ, komplementær og holistisk behandling, coaching og velvære. CTAA akkrediterer også kurs og kursleverandører. Beviset nedenfor viser mitt medlemskap som utøver for 2026–2027.",
     ctaaLink: "Les mer hos CTAA",
+    ctaaInsurance: "CTAA opplyser at medlemmer kan få tilgang til forsikringstilbud gjennom samarbeidspartnere. Ansvarsforsikring er ikke inkludert i medlemskapet, og mulighetene avhenger blant annet av hvor man bor.",
+    ctaaInsuranceLink: "Se CTAAs informasjon om forsikring",
     open: "Se dokument",
     contactTitle: "Kontakt",
     contactText: "Har du spørsmål om tilbudet? Du kan skrive til meg på e-post.",
@@ -83,8 +85,10 @@ const copy = {
     illustrationAlt: "Illustrated portrait of Henning Stockmann Ness in an office setting",
     coursesTitle: "Courses and documents",
     coursesIntro: "Here you can view my course certificates, CTAA membership certificate and the registration document for Aikiro.",
-    ctaaExplanation: "CTAA stands for Complementary Therapists Accredited Association. It is a UK-based professional association for practitioners in complementary therapy, coaching and wellness. CTAA offers practitioner memberships and accreditation for course providers. The certificate below shows my membership for 2026–2027.",
+    ctaaExplanation: "CTAA stands for Complementary Therapists Accredited Association. The UK-based professional association offers membership and assessment for practitioners in alternative, complementary and holistic therapies, coaching and wellness. CTAA also accredits courses and training providers. The certificate below shows my practitioner membership for 2026–2027.",
     ctaaLink: "Read more at CTAA",
+    ctaaInsurance: "CTAA says members may have access to insurance offers through its partners. Liability insurance is not included in membership, and availability depends in part on location.",
+    ctaaInsuranceLink: "See CTAA's insurance information",
     open: "View document",
     contactTitle: "Contact",
     contactText: "Have a question about the service? You can email me.",
@@ -183,6 +187,7 @@ export function NewDirection() {
           <h2>{t.coursesTitle}</h2>
           <p>{t.coursesIntro}</p>
           <p className="nd-ctaa-explanation">{t.ctaaExplanation} <a href="https://www.ctaamembers.com/aboutctaa" target="_blank" rel="noopener noreferrer">{t.ctaaLink} ↗</a></p>
+          <p className="nd-ctaa-explanation">{t.ctaaInsurance} <a href="https://www.ctaamembers.com/faqs" target="_blank" rel="noopener noreferrer">{t.ctaaInsuranceLink} ↗</a></p>
         </div>
         <ul className="nd-course-list">
           {certificates.map((certificate) => (
