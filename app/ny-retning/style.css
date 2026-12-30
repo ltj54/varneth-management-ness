@@ -87,6 +87,9 @@
 .nd-background { background: var(--nd-paper); }
 .nd-section-head,
 .nd-course-list { max-width: 760px; margin-left: auto !important; margin-right: auto !important; }
+.nd-ctaa-explanation { margin-top: 1.25rem !important; }
+.nd-ctaa-explanation a { color: var(--nd-accent); }
+.nd-ctaa-explanation a:hover { text-decoration: underline; text-underline-offset: .25rem; }
 .nd-course-list { margin-top: 2rem; padding: 0; border-top: 1px solid var(--nd-line); list-style: none; }
 .nd-course-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--nd-line); }
 .nd-course-list li > span { display: grid; gap: .15rem; }

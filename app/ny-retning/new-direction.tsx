@@ -42,6 +42,8 @@ const copy = {
     illustrationAlt: "Illustrert portrett av Henning Stockmann Ness i et kontormiljø",
     coursesTitle: "Kurs og dokumenter",
     coursesIntro: "Her finner du kursbevisene mine, medlemsbeviset fra CTAA og registreringsdokumentet for Aikiro.",
+    ctaaExplanation: "CTAA står for Complementary Therapists Accredited Association. Det er en britisk bransjeorganisasjon for utøvere innen komplementær behandling, coaching og velvære. CTAA tilbyr medlemskap for utøvere og akkreditering av kursleverandører. Beviset nedenfor viser mitt medlemskap for 2026–2027.",
+    ctaaLink: "Les mer hos CTAA",
     open: "Se dokument",
     contactTitle: "Kontakt",
     contactText: "Har du spørsmål om tilbudet? Du kan skrive til meg på e-post.",
@@ -81,6 +83,8 @@ const copy = {
     illustrationAlt: "Illustrated portrait of Henning Stockmann Ness in an office setting",
     coursesTitle: "Courses and documents",
     coursesIntro: "Here you can view my course certificates, CTAA membership certificate and the registration document for Aikiro.",
+    ctaaExplanation: "CTAA stands for Complementary Therapists Accredited Association. It is a UK-based professional association for practitioners in complementary therapy, coaching and wellness. CTAA offers practitioner memberships and accreditation for course providers. The certificate below shows my membership for 2026–2027.",
+    ctaaLink: "Read more at CTAA",
     open: "View document",
     contactTitle: "Contact",
     contactText: "Have a question about the service? You can email me.",
@@ -175,7 +179,11 @@ export function NewDirection() {
       </section>
 
       <section className="nd-background nd-section" id="kurs">
-        <div className="nd-section-head"><h2>{t.coursesTitle}</h2><p>{t.coursesIntro}</p></div>
+        <div className="nd-section-head">
+          <h2>{t.coursesTitle}</h2>
+          <p>{t.coursesIntro}</p>
+          <p className="nd-ctaa-explanation">{t.ctaaExplanation} <a href="https://www.ctaamembers.com/aboutctaa" target="_blank" rel="noopener noreferrer">{t.ctaaLink} ↗</a></p>
+        </div>
         <ul className="nd-course-list">
           {certificates.map((certificate) => (
             <li key={certificate.file}>
