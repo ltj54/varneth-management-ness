@@ -1,0 +1,8 @@
+.book-preview-page { min-height: 100vh; padding: clamp(1rem, 4vw, 3rem); background: #080909; color: #eee7dc; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.book-preview-heading { max-width: 1024px; margin: 0 auto 1.5rem; }
+.book-preview-heading a { color: #c7a370; text-decoration: none; }
+.book-preview-heading a:hover { text-decoration: underline; }
+.book-preview-heading h1 { margin: 1.5rem 0 .25rem; font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 400; }
+.book-preview-heading p { margin: .5rem 0; color: #c1b9ac; }
+.book-preview-frame { max-width: 1024px; margin: 0 auto; overflow-x: auto; }
+.book-preview-frame img { display: block; width: 1024px; max-width: none; height: auto; }

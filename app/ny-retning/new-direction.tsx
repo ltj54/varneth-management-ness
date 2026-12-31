@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ContactForm } from "../contact-form";
 import { certificates } from "../certificates";
+import { BookPreview } from "./book-preview";
 
 const basePath = process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? "";
 const liftUpUrl = "https://open.spotify.com/playlist/4oVSFjTjRKEowuHdfMS1R3";
@@ -40,12 +41,17 @@ const copy = {
     aboutTitle: "Om meg",
     aboutText: "Jeg heter Henning Stockmann Ness og arbeider som sosial terapeut. Jeg har 15 års erfaring med sosiale og atferdsmessige utfordringer. Jeg tar videreutdanning innen psykologi. Jeg tilbyr møter både mobilt og på nett via Zoom. Jeg planlegger å åpne et fysisk kontor i Førde i Sunnfjord i løpet av 2027.",
     illustrationAlt: "Illustrert portrett av Henning Stockmann Ness i et kontormiljø",
+    bookTitle: "I pappas trygge armer",
+    bookText: "Jeg skriver på en bok om en vanskelig barndom, skjulte sannheter og veien til trygghet. Temaene har også sammenheng med arbeidet mitt som sosial terapeut. Boken er under arbeid.",
+    bookPreviewLink: "Se en smakebit fra kapittel 1",
+    bookAlt: "Omslag til boken I pappas trygge armer av Henning Stockmann Ness",
     coursesTitle: "Kurs og dokumenter",
     coursesIntro: "Her finner du kursbevisene mine, medlemsbeviset fra CTAA og registreringsdokumentet for Aikiro.",
     ctaaExplanation: "CTAA står for Complementary Therapists Accredited Association. Den britiske bransjeorganisasjonen tilbyr medlemskap og vurdering av utøvere innen alternativ, komplementær og holistisk behandling, coaching og velvære. CTAA akkrediterer også kurs og kursleverandører. Beviset nedenfor viser mitt medlemskap som utøver for 2026–2027.",
     ctaaLink: "Les mer hos CTAA",
     ctaaInsurance: "CTAA opplyser at medlemmer kan få tilgang til forsikringstilbud gjennom samarbeidspartnere. Ansvarsforsikring er ikke inkludert i medlemskapet, og mulighetene avhenger blant annet av hvor man bor.",
     ctaaInsuranceLink: "Se CTAAs informasjon om forsikring",
+    ctaaLogoAlt: "CTAA-logo med teksten Approved Practitioner",
     open: "Se dokument",
     contactTitle: "Kontakt",
     contactText: "Har du spørsmål om tilbudet? Du kan skrive til meg på e-post.",
@@ -83,12 +89,17 @@ const copy = {
     aboutTitle: "About me",
     aboutText: "My name is Henning Stockmann Ness, and I work as a social therapist. I have 15 years of experience with social and behavioural challenges. I am undertaking further education in psychology. I offer both mobile and online meetings through Zoom. I plan to open an office in Førde, Sunnfjord, during 2027.",
     illustrationAlt: "Illustrated portrait of Henning Stockmann Ness in an office setting",
+    bookTitle: "I pappas trygge armer",
+    bookText: "I am writing a book about a difficult childhood, hidden truths and the path to safety. Its themes also relate to my work as a social therapist. The book is still in progress.",
+    bookPreviewLink: "See a preview of chapter 1",
+    bookAlt: "Cover of I pappas trygge armer by Henning Stockmann Ness",
     coursesTitle: "Courses and documents",
     coursesIntro: "Here you can view my course certificates, CTAA membership certificate and the registration document for Aikiro.",
     ctaaExplanation: "CTAA stands for Complementary Therapists Accredited Association. The UK-based professional association offers membership and assessment for practitioners in alternative, complementary and holistic therapies, coaching and wellness. CTAA also accredits courses and training providers. The certificate below shows my practitioner membership for 2026–2027.",
     ctaaLink: "Read more at CTAA",
     ctaaInsurance: "CTAA says members may have access to insurance offers through its partners. Liability insurance is not included in membership, and availability depends in part on location.",
     ctaaInsuranceLink: "See CTAA's insurance information",
+    ctaaLogoAlt: "CTAA logo with the words Approved Practitioner",
     open: "View document",
     contactTitle: "Contact",
     contactText: "Have a question about the service? You can email me.",
@@ -182,12 +193,24 @@ export function NewDirection() {
         </div>
       </section>
 
+      <section className="nd-book nd-section" id="bok">
+        <div className="nd-book-inner">
+          <div>
+            <h2>{t.bookTitle}</h2>
+            <p>{t.bookText}</p>
+            <BookPreview label={t.bookPreviewLink} language={language} />
+          </div>
+          <Image src={`${basePath}/i-pappas-trygge-armer-cover.png`} alt={t.bookAlt} width={1024} height={1536} sizes="(max-width: 700px) 80vw, 300px" />
+        </div>
+      </section>
+
       <section className="nd-background nd-section" id="kurs">
         <div className="nd-section-head">
           <h2>{t.coursesTitle}</h2>
           <p>{t.coursesIntro}</p>
           <p className="nd-ctaa-explanation">{t.ctaaExplanation} <a href="https://www.ctaamembers.com/aboutctaa" target="_blank" rel="noopener noreferrer">{t.ctaaLink} ↗</a></p>
           <p className="nd-ctaa-explanation">{t.ctaaInsurance} <a href="https://www.ctaamembers.com/faqs" target="_blank" rel="noopener noreferrer">{t.ctaaInsuranceLink} ↗</a></p>
+          <Image className="nd-ctaa-mark" src={`${basePath}/ctaa-approved-practitioner.png`} alt={t.ctaaLogoAlt} width={500} height={500} sizes="176px" />
         </div>
         <ul className="nd-course-list">
           {certificates.map((certificate) => (
