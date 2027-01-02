@@ -89,6 +89,9 @@
 .nd-book-inner p { color: var(--nd-muted); }
 .nd-book-preview-link { display: inline-block; margin-top: 1.25rem; padding: 0; border: 0; background: none; color: var(--nd-accent); font: inherit; font-weight: 600; cursor: pointer; }
 .nd-book-preview-link:hover { text-decoration: underline; text-underline-offset: .25rem; }
+.nd-book-music-note { margin-top: 1.5rem !important; }
+.nd-book-music-link { display: inline-block; margin-top: .5rem; color: var(--nd-accent); font-weight: 600; }
+.nd-book-music-link:hover { text-decoration: underline; text-underline-offset: .25rem; }
 .nd-book-dialog { width: min(1100px, calc(100vw - 2rem)); max-width: none; max-height: calc(100dvh - 2rem); padding: 0; border: 1px solid var(--nd-line); background: var(--nd-paper); color: var(--nd-ink); }
 .nd-book-dialog[open] { display: flex; flex-direction: column; }
 .nd-book-dialog::backdrop { background: #000c; }

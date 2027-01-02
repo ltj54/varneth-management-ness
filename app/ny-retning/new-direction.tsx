@@ -8,6 +8,7 @@ import { BookPreview } from "./book-preview";
 
 const basePath = process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? "";
 const liftUpUrl = "https://open.spotify.com/playlist/4oVSFjTjRKEowuHdfMS1R3";
+const bookMusicUrl = "https://open.spotify.com/playlist/2yZdd4p0V3w4EYH8YBAaUE";
 
 const copy = {
   nb: {
@@ -44,6 +45,8 @@ const copy = {
     bookTitle: "I pappas trygge armer",
     bookText: "Jeg skriver på en bok om en vanskelig barndom, skjulte sannheter og veien til trygghet. Temaene har også sammenheng med arbeidet mitt som sosial terapeut. Boken er under arbeid.",
     bookPreviewLink: "Se en smakebit fra kapittel 1",
+    bookMusicText: "Musikken gir et innblikk i bokens alvorlige temaer.",
+    bookMusicLink: "Hør spillelisten på Spotify",
     bookAlt: "Omslag til boken I pappas trygge armer av Henning Stockmann Ness",
     coursesTitle: "Kurs og dokumenter",
     coursesIntro: "Her finner du kursbevisene mine, medlemsbeviset fra CTAA og registreringsdokumentet for Aikiro.",
@@ -92,6 +95,8 @@ const copy = {
     bookTitle: "I pappas trygge armer",
     bookText: "I am writing a book about a difficult childhood, hidden truths and the path to safety. Its themes also relate to my work as a social therapist. The book is still in progress.",
     bookPreviewLink: "See a preview of chapter 1",
+    bookMusicText: "The music offers an introduction to the book's serious themes.",
+    bookMusicLink: "Listen to the playlist on Spotify",
     bookAlt: "Cover of I pappas trygge armer by Henning Stockmann Ness",
     coursesTitle: "Courses and documents",
     coursesIntro: "Here you can view my course certificates, CTAA membership certificate and the registration document for Aikiro.",
@@ -199,6 +204,8 @@ export function NewDirection() {
             <h2>{t.bookTitle}</h2>
             <p>{t.bookText}</p>
             <BookPreview label={t.bookPreviewLink} language={language} />
+            <p className="nd-book-music-note">{t.bookMusicText}</p>
+            <a className="nd-book-music-link" href={bookMusicUrl} target="_blank" rel="noopener noreferrer">{t.bookMusicLink} ↗</a>
           </div>
           <Image src={`${basePath}/i-pappas-trygge-armer-cover.png`} alt={t.bookAlt} width={1024} height={1536} sizes="(max-width: 700px) 80vw, 300px" />
         </div>
